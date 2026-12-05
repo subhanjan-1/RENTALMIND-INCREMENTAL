@@ -1,0 +1,16 @@
+{
+    "model": "Decision Tree",
+    "selection_metric": "5-fold cross-validation recall",
+    "cv_best_recall": 0.7919732441471573,
+    "cv_train_recall_at_best_params": 0.8193979933110368,
+    "cv_validation_recall_at_best_params": 0.7919732441471573,
+    "best_params": {
+        "classifier__max_depth": 4,
+        "classifier__min_samples_leaf": 5
+    },
+    "model_path": "Day3\\models\\churn_v3.joblib",
+    "dataset": "Day1\\data\\Churn.csv",
+    "test_size": 0.2,
+    "random_state": 42,
+    "cv_folds": 5
+}

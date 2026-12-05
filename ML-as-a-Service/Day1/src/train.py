@@ -18,10 +18,9 @@ from sklearn.metrics import (
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
-from sklearn.compose import make_column_selector
 
 DAY1_DIR = Path(__file__).resolve().parents[1]
-DATA_PATH = DAY1_DIR / "data" / "raw" / "WA_Fn-UseC_-Telco-Customer-Churn.csv"
+DATA_PATH = DAY1_DIR / "data" / "Churn.csv"
 MODEL_DIR = DAY1_DIR / "models"
 ARTIFACT_DIR = DAY1_DIR / "artifacts"
 MODEL_PATH = MODEL_DIR / "churn_pipeline.joblib"

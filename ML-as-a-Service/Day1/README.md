@@ -100,4 +100,4 @@ predictions = service.predict(customer_data)
 print(predictions)
 ```
 
-**Day 1 Deliverable:** A working, evaluated and persisted customer churn prediction pipeline establishing the ML foundation for RetailMind AI.
+**Day 1 Deliverable:** A working, evaluated and persisted customer churn prediction pipeline establishing the ML foundation for RetailMind AI

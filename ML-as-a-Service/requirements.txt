@@ -1,9 +1,19 @@
 
-numpy
-pandas
-scipy
+# numpy
+# pandas
+# scipy
+# scikit-learn==1.2.1
+# joblib
+# streamlit
+# plotly
+# xgboost
+
+streamlit
+numpy==1.24.4
+pandas==2.0.3
+scipy==1.10.1
 scikit-learn==1.2.1
 joblib
-streamlit
 plotly
-xgboost
+xgboost==1.7.6
+

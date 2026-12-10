@@ -3,13 +3,11 @@ import streamlit as st
 import pickle
 import re
 import nltk
-
+import Path
 from nltk.tokenize import word_tokenize
 from nltk.corpus import stopwords
 
-# -------------------------------
-# Page Configuration
-# -------------------------------
+
 st.set_page_config(
     page_title="Amazon Review Analyzer",
     page_icon="🛒",
@@ -33,20 +31,20 @@ def load_nltk_resources():
 stop_words = load_nltk_resources()
 
 
+BASE_DIR = Path(__file__).resolve().parent
+
 @st.cache_resource
 def load_model():
-    with open("review_sentiment_model.pkl", "rb") as file:
+    model_path = BASE_DIR / "review_sentiment_model.pkl"
+
+    if not model_path.exists():
+        raise FileNotFoundError(
+            f"Model file not found at: {model_path}"
+        )
+
+    with open(model_path, "rb") as file:
         return pickle.load(file)
 
-try:
-    loaded_model = load_model()
-except Exception as e:
-    st.error(f"Model loading failed: {e}")
-    st.stop()
-
-# -------------------------------
-# Text Cleaning
-# -------------------------------
 def clean_text(text):
     text = str(text).lower()
 

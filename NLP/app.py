@@ -3,7 +3,7 @@ import streamlit as st
 import pickle
 import re
 import nltk
-import Path
+from pathlib import Path
 from nltk.tokenize import word_tokenize
 from nltk.corpus import stopwords
 

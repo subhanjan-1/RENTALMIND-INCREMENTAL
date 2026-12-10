@@ -44,7 +44,7 @@ def load_model():
 
     with open(model_path, "rb") as file:
         return pickle.load(file)
-
+loaded_model = load_model()
 def clean_text(text):
     text = str(text).lower()
 
